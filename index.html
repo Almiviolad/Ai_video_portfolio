@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AI video creator producing cinematic commercials, product ads and brand stories.">
+  <title>Maiko | AI Video Creator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Michael Aloh home"><span class="brand-mark">M</span><span>Maiko<span class="brand-dot">.</span></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <nav class="main-nav" id="mainNav">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#services">What I do</a>
+        <a class="nav-contact" href="#contact">Let's talk <span>↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> INDEPENDENT AI VIDEO CREATOR</p>
+          <h1>Ideas into<br><span class="gradient-text">moving stories.</span></h1>
+          <p class="hero-intro">I create cinematic AI-powered videos and commercials that help brands capture attention, tell better stories and make people feel something.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#work">Explore my work <span>↘</span></a>
+            <a class="text-link" href="#contact">Work with me <span>↗</span></a>
+          </div>
+          <div class="hero-meta"><span>AI VIDEO</span><i></i><span>CREATIVE DIRECTION</span><i></i><span>VIDEO EDITING</span></div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+          <div class="hero-art-card">
+            <div class="art-topline"><span>CREATIVE VISUALS</span><span>01 / 04</span></div>
+            <div class="art-image"><div class="art-glow"></div><div class="art-bottle"></div><div class="art-caption">MAKE<br>THEM<br><em>FEEL IT.</em></div></div>
+            <div class="art-bottomline"><span>CONCEPT → FRAME → STORY</span><span>2026</span></div>
+          </div>
+          <div class="floating-tag tag-top">AI × STORYTELLING</div>
+          <div class="floating-tag tag-bottom">MADE TO MOVE PEOPLE.</div>
+        </div>
+      </section>
+
+      <section class="work-section section-pad" id="work">
+        <div class="section-heading">
+          <div><p class="eyebrow">SELECTED PROJECTS</p><h2>Work that <span class="muted-heading">speaks.</span></h2></div>
+          <p class="section-note">A selection of concepts, experiments and commercial-style projects.</p>
+        </div>
+        <div class="filter-bar" id="filterBar" aria-label="Filter projects">
+          <button class="filter-button active" data-filter="all">All work <span class="filter-count" id="allCount">0</span></button>
+          <button class="filter-button" data-filter="product">Product commercials</button>
+          <button class="filter-button" data-filter="lifestyle">Lifestyle & fashion</button>
+          <button class="filter-button" data-filter="food">Food & beverage</button>
+          <button class="filter-button" data-filter="story">Brand storytelling</button>
+          <button class="filter-button" data-filter="experimental">Experimental</button>
+        </div>
+        <div class="project-grid" id="projectGrid" aria-live="polite"></div>
+        <p class="empty-state" id="emptyState" hidden>No projects in this category yet. More work is on the way.</p>
+      </section>
+
+      <section class="about-section section-pad" id="about">
+        <div class="section-heading">
+          <div><p class="eyebrow">A LITTLE ABOUT ME</p><h2>Curious mind.<br><span class="muted-heading">Creative eye.</span></h2></div>
+          <p class="section-note">A mix of technology, visual creativity and a genuine interest in how stories connect with people.</p>
+        </div>
+        <div class="about-layout">
+          <div class="portrait-wrap">
+            <!-- Replace assets/profile.jpg with your own portrait. -->
+            <img src="assets/profile.jpg" alt="Portrait of Michael Aloh" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+            <div class="portrait-placeholder">
+              <img src="assets/profile.jpg" alt="profile-img">
+            </div>
+            <span class="portrait-label">MICHAEL ALOH · AI VIDEO CREATOR</span>
+          </div>
+          <div class="about-copy">
+            <p class="about-lead">I'm Michael, a creative technologist with a background in physics and software development, exploring the intersection of AI, video and advertising.</p>
+            <p>I use AI video tools, creative direction and editing to turn ideas into engaging visual content. From product-focused commercials to story-led brand videos, I enjoy shaping the concept, building the scenes and refining the final edit.</p>
+            <p>My approach is simple: the technology is a tool. The idea, the details and the story are what make the work matter.</p>
+            <div class="tool-list"><span>Google Flow</span><span>Gemini</span><span>CapCut</span><span>Creative direction</span><span>Kling Ai</span><span>Seedance</span></div>
+            <a class="text-link" href="#contact">Have a project in mind? <span>↗</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="services-section section-pad" id="services">
+        <div class="section-heading">
+          <div><p class="eyebrow">WHAT I DO</p><h2>From first idea<br>to <span class="muted-heading">final cut.</span></h2></div>
+          <p class="section-note">Focused creative services for brands, founders and businesses.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card"><span class="service-number">01</span><div class="service-icon">✳</div><h3>AI commercial videos</h3><p>Short-form advertisements designed to introduce products, create desire and hold attention.</p></article>
+          <article class="service-card"><span class="service-number">02</span><div class="service-icon">◈</div><h3>Product storytelling</h3><p>Visual concepts that show what makes a product useful, distinctive or worth remembering.</p></article>
+          <article class="service-card"><span class="service-number">03</span><div class="service-icon">⌁</div><h3>AI video editing</h3><p>Scene selection, pacing, transitions, sound and finishing that bring the story together.</p></article>
+        </div>
+      </section>
+
+      <section class="contact-section section-pad" id="contact">
+        <div class="contact-panel">
+          <p class="eyebrow">HAVE A PROJECT IN MIND?</p>
+          <h2>Let's make<br><span class="gradient-text">something memorable.</span></h2>
+          <p>Tell me about your brand, product or idea. Let's explore what we can create together.</p>
+          <a class="button button-primary" href="mailto:mykelaloh@gmail.com?subject=Let's%20work%20together">Start a conversation <span>↗</span></a>
+          <div class="contact-details"><a href="mailto:mykelaloh@gmail.com">mykelaloh@gmail.com</a><span>Available for freelance projects</span></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer"><a class="brand" href="#home"><span class="brand-mark">M</span><span>Maiko<span class="brand-dot">.</span></span></a><span>AI VIDEO · CREATIVE PRODUCTION</span><span>© <span id="year"></span> Maiko</span></footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
